@@ -50,7 +50,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
     }
 
     override fun onInit(status: Int) {
-        tts.language = Locale("es", "DO")
+        tts.language = Locale("es", "ES")
     }
 
     private fun hablar(s: String) {
